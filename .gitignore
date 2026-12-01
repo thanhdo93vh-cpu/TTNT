@@ -1,0 +1,18 @@
+# Ảnh, nhãn và video trao đổi qua Drive của nhóm
+/raw/**
+!/raw/.gitkeep
+/labels/**
+!/labels/.gitkeep
+/videos/**
+!/videos/.gitkeep
+/dataset/
+/runs/
+*.pt
+*.onnx
+*.mp4
+*.zip
+*.xlsx
+*.xlsx.inspect.ndjson
+.ipynb_checkpoints/
+__pycache__/
+.env
