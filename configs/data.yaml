@@ -1,0 +1,9 @@
+# Phù hợp với đường dẫn dataset trong notebook Google Colab.
+path: /content/rac
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: plastic
+  1: metal
+  2: paper_cardboard
